@@ -1,0 +1,11 @@
+[project]
+name = "bitbucket-mcp"
+version = "0.1.0"
+dependencies = [
+    "fastmcp",
+    "httpx",
+]
+
+[project.scripts]
+# Questo crea un comando veloce per l'avvio
+start-mcp = "mcp_server:mcp.run"
